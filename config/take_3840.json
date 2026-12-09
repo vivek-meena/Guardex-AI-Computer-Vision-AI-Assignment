@@ -1,0 +1,11 @@
+{
+  "take": "3840",
+  "clockwise_after_display_rotation": true,
+  "analysis_size": [768,432],
+  "a4_corners_px": [[255.9,48.0],[737.0,47.0],[733.0,391.0],[251.5,386.3]],
+  "gate_fraction": 0.88,
+  "strip_y_fraction": [0.65,0.998],
+  "strip_min_x_fraction": 0.416,
+  "object_min_x_fraction": 0.326,
+  "expected_circle_diameter_px": 47.0
+}
